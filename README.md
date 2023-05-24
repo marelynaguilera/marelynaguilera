@@ -10,6 +10,8 @@ I also think that there is power in communities, so I actively participate in <a
 
 Find me around the web 🌎 <a target="_blank" href="https://iterative.me">https://iterative.me</a> where I write my thoughts and my learnings on how to deliver better software through collaboration and communication, and, of course, better techniques (manual and automated) with the understanding that the responsibility for quality lies with the entire team and at all levels of our software development process.
 
+If you are a tester or you want to get into testing field, I can help you. Check my Mentoring service on   <a target="_blank" href="https://iterative.me/mentoring">https://iterative.me/mentoring</a>  
+
 :pencil: Read me on <a target="_blank" href="https://iterative.me/blog">iterative.me</a>
 
 :bulb: Sharing updates on <a target="_blank" href="https://www.linkedin.com/in/marelyn/">LinkedIn</a>
