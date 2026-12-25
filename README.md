@@ -2,7 +2,7 @@
 
 Software Engineer with 20+ years in the industry and a deep passion for quality — from the first line of requirements to the final release.
  
-For the past 9 years I've specialized as a Software Engineer in Test, building test strategies and automation frameworks that scale. I work with Playwright, Cypress, WebdriverIO, Appium, Cucumber, and Python, as well as low-code tools like Functionize and Reflect. I integrate AI tools such as GitHub Copilot into my testing workflows to move faster without sacrificing quality.
+For the past 9 years I've specialized as a Software Engineer in Test, building test strategies and automation frameworks that scale. I work with Playwright, Cypress, WebdriverIO, Appium, Cucumber, and Python, as well as low-code tools like Functionize and Reflect. I integrate AI tools such as GitHub Copilot an Claude into my testing workflows to move faster without sacrificing quality.
  
 My broader background as a JavaScript web developer and Scrum Master gives me a full-cycle perspective on software delivery — I don't just test software, I help teams build it right from the start. I've led QA initiatives and contributed as an individual contributor across Agile teams, always championing the idea that quality is everyone's responsibility.
   
