@@ -10,7 +10,7 @@ What I bring beyond technical skills: sharp analytical thinking, strong communic
  
 Outside of work, I invest in the community:
  
-✍🏻 I run iterative.me — a blog with free guides to help people break into test automation.
+✍🏻 I run [iterative.me](iterative.me) — a blog with free guides to help people break into test automation.
 
 🧪 I'm part of [Under Test](https://linktr.ee/under_test/) (the largest testing community in Latam), where I designed the mentorship program and regularly share knowledge.
 
